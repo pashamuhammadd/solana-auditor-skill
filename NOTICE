@@ -1,0 +1,17 @@
+Solana Auditor Skill
+Copyright (c) 2026 Pasha Muhammad
+
+This project provides a structured security auditing framework for
+Solana smart contracts and Anchor programs.
+
+The framework is intended for educational, research, and security
+review purposes.
+
+This framework does not guarantee the absence of vulnerabilities and
+should not be considered a replacement for professional security audits.
+
+Author:
+Pasha Muhammad
+
+Repository:
+https://github.com/<pashamuhammadd>/solana-auditor-skill

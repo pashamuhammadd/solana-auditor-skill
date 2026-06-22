@@ -1,0 +1,28 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Node
+node_modules/
+
+# Environment
+.env
+.env.local
+
+# Build
+dist/
+build/
+out/
+
+# Coverage
+coverage/
+
+# Temporary
+tmp/
+temp/
