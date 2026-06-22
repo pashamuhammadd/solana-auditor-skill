@@ -3,7 +3,7 @@
 name: solana-auditor-skill
 description: Comprehensive security auditing workflow for Solana smart contracts and Anchor programs.
 allowed-tools: Read, Grep, Glob
--------------------------------
+---
 
 # Solana Auditor Skill
 
